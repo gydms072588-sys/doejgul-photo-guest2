@@ -1,0 +1,152 @@
+{
+  "brand": "#됒굴포토",
+  "watermarkOpacity": 0.5,
+  "schemaVersion": 3,
+  "revision": 1,
+  "defaultPriceGil": 50,
+  "applicationTitle": "신청서 안내",
+  "applicationSubtitle": "촬영 샘플 안내",
+  "publicPrepaidGil": null,
+  "applicationForm": {
+    "intro": "신청 양식에 이상이 있다면 사진사에게 문의해 주세요.",
+    "fields": []
+  },
+  "stickers": {
+    "frogLabel": "사진사 PICK",
+    "heartLabel": "사진 추가"
+  },
+  "typeNames": [
+    "#01 타입"
+  ],
+  "photos": {},
+  "types": [
+    {
+      "id": "guest-type-01",
+      "name": "#01 타입",
+      "order": 0,
+      "description": "",
+      "photos": [
+        {
+          "id": "guest-sample-01",
+          "number": 1,
+          "src": "",
+          "caption": "",
+          "ownerPick": false,
+          "priceMode": "default",
+          "customPriceGil": null,
+          "priceNote": ""
+        },
+        {
+          "id": "guest-sample-02",
+          "number": 2,
+          "src": "",
+          "caption": "",
+          "ownerPick": false,
+          "priceMode": "default",
+          "customPriceGil": null,
+          "priceNote": ""
+        },
+        {
+          "id": "guest-sample-03",
+          "number": 3,
+          "src": "",
+          "caption": "",
+          "ownerPick": false,
+          "priceMode": "default",
+          "customPriceGil": null,
+          "priceNote": ""
+        },
+        {
+          "id": "guest-sample-04",
+          "number": 4,
+          "src": "",
+          "caption": "",
+          "ownerPick": false,
+          "priceMode": "default",
+          "customPriceGil": null,
+          "priceNote": ""
+        },
+        {
+          "id": "guest-sample-05",
+          "number": 5,
+          "src": "",
+          "caption": "",
+          "ownerPick": false,
+          "priceMode": "default",
+          "customPriceGil": null,
+          "priceNote": ""
+        },
+        {
+          "id": "guest-sample-06",
+          "number": 6,
+          "src": "",
+          "caption": "",
+          "ownerPick": false,
+          "priceMode": "default",
+          "customPriceGil": null,
+          "priceNote": ""
+        },
+        {
+          "id": "guest-sample-07",
+          "number": 7,
+          "src": "",
+          "caption": "",
+          "ownerPick": false,
+          "priceMode": "default",
+          "customPriceGil": null,
+          "priceNote": ""
+        },
+        {
+          "id": "guest-sample-08",
+          "number": 8,
+          "src": "",
+          "caption": "",
+          "ownerPick": false,
+          "priceMode": "default",
+          "customPriceGil": null,
+          "priceNote": ""
+        },
+        {
+          "id": "guest-sample-09",
+          "number": 9,
+          "src": "",
+          "caption": "",
+          "ownerPick": false,
+          "priceMode": "default",
+          "customPriceGil": null,
+          "priceNote": ""
+        },
+        {
+          "id": "guest-sample-10",
+          "number": 10,
+          "src": "",
+          "caption": "",
+          "ownerPick": false,
+          "priceMode": "default",
+          "customPriceGil": null,
+          "priceNote": ""
+        },
+        {
+          "id": "guest-sample-11",
+          "number": 11,
+          "src": "",
+          "caption": "",
+          "ownerPick": false,
+          "priceMode": "default",
+          "customPriceGil": null,
+          "priceNote": ""
+        },
+        {
+          "id": "guest-sample-12",
+          "number": 12,
+          "src": "",
+          "caption": "",
+          "ownerPick": false,
+          "priceMode": "default",
+          "customPriceGil": null,
+          "priceNote": ""
+        }
+      ]
+    }
+  ]
+}
