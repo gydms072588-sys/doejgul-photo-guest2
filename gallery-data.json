@@ -2,7 +2,7 @@
   "brand": "#됒굴포토",
   "watermarkOpacity": 0.5,
   "schemaVersion": 3,
-  "revision": 1798599054518,
+  "revision": 1798599277497,
   "defaultPriceGil": 50,
   "applicationTitle": "신청서 안내",
   "applicationSubtitle": "촬영 샘플 안내",
@@ -53,7 +53,8 @@
     "heartLabel": "사진 추가"
   },
   "typeNames": [
-    "로판공작영애"
+    "로판공작영애",
+    "학생회장"
   ],
   "photos": {},
   "types": [
@@ -326,6 +327,222 @@
           "caption": "",
           "ownerPick": true,
           "sha256": "d03cc7eab59e8595f6028894337ba73485daa59caf8de2c353882e3f35d407c5"
+        },
+        {
+          "priceMode": "default",
+          "customPriceGil": null,
+          "priceNote": "",
+          "id": "sample-3829b314-b96a-4637-9f38-0ac85d04e4b8",
+          "number": 25,
+          "src": "",
+          "caption": "",
+          "ownerPick": false
+        }
+      ]
+    },
+    {
+      "id": "type-8a3ee1ce-566f-4562-a71a-f59b1a6e8174",
+      "name": "학생회장",
+      "order": 1,
+      "description": "",
+      "photos": [
+        {
+          "id": "sample-8c24bf7a-bc01-467d-853e-75d7b4eaba9b",
+          "number": 1,
+          "src": "photos/sample-8c24bf7a-bc01-467d-853e-75d7b4eaba9b-a7f622af-c46f-45e6-9cf0-bc7a14f7e831.png",
+          "caption": "",
+          "ownerPick": false,
+          "priceMode": "default",
+          "customPriceGil": null,
+          "priceNote": "",
+          "sha256": "337bb6267983bbfa5195f56ce4c1d579b7e622a2b283bbb0124b9dcb3377a09c"
+        },
+        {
+          "id": "sample-a3f0c7c7-68eb-441d-958d-26d81a0ebeb4",
+          "number": 2,
+          "src": "photos/sample-a3f0c7c7-68eb-441d-958d-26d81a0ebeb4-cf1453a7-2879-4d4d-82f0-dbafac08fb71.png",
+          "caption": "",
+          "ownerPick": false,
+          "priceMode": "default",
+          "customPriceGil": null,
+          "priceNote": "",
+          "sha256": "60d175052375b864011baa4eef73acd03a84550ec3636f4065441fe7eff709a7"
+        },
+        {
+          "id": "sample-7e19b585-ea40-408f-874f-48aabe46938f",
+          "number": 3,
+          "src": "photos/sample-7e19b585-ea40-408f-874f-48aabe46938f-afc919f6-0e44-44be-8fa7-542212dc7c2a.png",
+          "caption": "",
+          "ownerPick": false,
+          "priceMode": "default",
+          "customPriceGil": null,
+          "priceNote": "",
+          "sha256": "20393e49ce7648295d14df58a3f6c94b267b09606967313feccb95fbc987b3c7"
+        },
+        {
+          "id": "sample-9fddf83d-b37c-4f80-a3e5-150a306ccd98",
+          "number": 4,
+          "src": "photos/sample-9fddf83d-b37c-4f80-a3e5-150a306ccd98-1161c9ae-bd0c-4af7-9960-84f51d4612b2.png",
+          "caption": "",
+          "ownerPick": true,
+          "priceMode": "default",
+          "customPriceGil": null,
+          "priceNote": "",
+          "sha256": "3e7778c2fd8b810be95d371d913a60da589bd54f451a1942ddc4aaeab297fc2e"
+        },
+        {
+          "id": "sample-57f09f71-c1c2-476d-9baa-abc581a375f9",
+          "number": 5,
+          "src": "photos/sample-57f09f71-c1c2-476d-9baa-abc581a375f9-5f68d7de-43de-47e7-b095-1cf56d07e4ec.png",
+          "caption": "",
+          "ownerPick": false,
+          "priceMode": "default",
+          "customPriceGil": null,
+          "priceNote": "",
+          "sha256": "d1d08d527bcf406453ecbbe0e2429c32b55e6cbee5be6049f0719fad35170b4d"
+        },
+        {
+          "id": "sample-7f438afa-ba3f-4adb-9fe1-c1f47bd4c7ef",
+          "number": 6,
+          "src": "photos/sample-7f438afa-ba3f-4adb-9fe1-c1f47bd4c7ef-6603c06a-d381-4cf0-af5a-6c40acd2b250.png",
+          "caption": "",
+          "ownerPick": false,
+          "priceMode": "default",
+          "customPriceGil": null,
+          "priceNote": "",
+          "sha256": "617ae101714edc1d1c604f3ef097826e2cb00b29f271afcc07c73f64d0424292"
+        },
+        {
+          "id": "sample-05c24b6a-50cf-4121-b799-576226364c4c",
+          "number": 7,
+          "src": "photos/sample-05c24b6a-50cf-4121-b799-576226364c4c-6b8d4d58-7827-4df1-b484-02498f2dc802.png",
+          "caption": "",
+          "ownerPick": false,
+          "priceMode": "default",
+          "customPriceGil": null,
+          "priceNote": "",
+          "sha256": "568fa26261a1a3428b771b4ddaebb5d1a616237902834bb3ae68801b19be3966"
+        },
+        {
+          "id": "sample-c0529cf9-068e-4824-99d2-1072cd21cb3f",
+          "number": 8,
+          "src": "photos/sample-c0529cf9-068e-4824-99d2-1072cd21cb3f-f6095f66-49d2-4c68-9e6e-2fb9366921c2.png",
+          "caption": "",
+          "ownerPick": false,
+          "priceMode": "default",
+          "customPriceGil": null,
+          "priceNote": "",
+          "sha256": "80eed60c416ac8eec67d8a0365229fd9914b99ae4a36a741c56cf250d1cb3ec5"
+        },
+        {
+          "id": "sample-286e330b-d101-43d4-a44b-af98d755da43",
+          "number": 9,
+          "src": "photos/sample-286e330b-d101-43d4-a44b-af98d755da43-0b577a81-bc28-41c8-a6e8-5a05564c0683.png",
+          "caption": "",
+          "ownerPick": false,
+          "priceMode": "default",
+          "customPriceGil": null,
+          "priceNote": "",
+          "sha256": "b78f50cfdd8952dfdaf069a610659498d9ebfdeba26eaf1f07bbb878e581779b"
+        },
+        {
+          "id": "sample-7a3c78f4-f42d-445b-8aff-7818f3ca9536",
+          "number": 10,
+          "src": "photos/sample-7a3c78f4-f42d-445b-8aff-7818f3ca9536-026d9c66-2761-424e-815b-41195a2603e6.png",
+          "caption": "",
+          "ownerPick": false,
+          "priceMode": "default",
+          "customPriceGil": null,
+          "priceNote": "",
+          "sha256": "bf353abaecf77161f9caade7c9fdb8f7c0b399165a88849f93b41a1f2a4d1a93"
+        },
+        {
+          "id": "sample-ca4cf8a7-f2b2-49d8-b407-ca14c6d0fb26",
+          "number": 11,
+          "src": "photos/sample-ca4cf8a7-f2b2-49d8-b407-ca14c6d0fb26-22d8d03c-9df1-4dd7-9a58-c7e3cf28c668.png",
+          "caption": "",
+          "ownerPick": false,
+          "priceMode": "default",
+          "customPriceGil": null,
+          "priceNote": "",
+          "sha256": "e0933189a6b5b0123feb50b729e1adc4680dbcc5f35c07ff2e942bbde98695ac"
+        },
+        {
+          "priceMode": "default",
+          "customPriceGil": null,
+          "priceNote": "",
+          "id": "sample-26932033-0d5f-4c8a-b6d8-ba1c24388c78",
+          "number": 12,
+          "src": "photos/sample-26932033-0d5f-4c8a-b6d8-ba1c24388c78-4d95f6b6-6f62-42c5-bc18-c557e4413771.png",
+          "caption": "",
+          "ownerPick": false,
+          "sha256": "7ec9a3d8d8cdde3b22cda43e577f5e7bece7b33f349d360b0053efac0603cb61"
+        },
+        {
+          "priceMode": "default",
+          "customPriceGil": null,
+          "priceNote": "",
+          "id": "sample-663eba64-94cc-49ff-aefc-3a668bf468f1",
+          "number": 13,
+          "src": "photos/sample-663eba64-94cc-49ff-aefc-3a668bf468f1-93d4b9bb-c0e4-4d34-acad-7fdba2b901fa.png",
+          "caption": "",
+          "ownerPick": false,
+          "sha256": "41d5d2025764e514adcb44e9593b6ed73be21535751cdd327844954c19d877fe"
+        },
+        {
+          "priceMode": "default",
+          "customPriceGil": null,
+          "priceNote": "",
+          "id": "sample-72cccc88-cf24-44d2-a8ff-49e96b3bea50",
+          "number": 14,
+          "src": "photos/sample-72cccc88-cf24-44d2-a8ff-49e96b3bea50-e0e81de2-3557-4529-b369-44aad95aedec.png",
+          "caption": "",
+          "ownerPick": false,
+          "sha256": "cb5c70858d569f3eb027e0f6bc1a010674d46bbdf6efcbd4f0106a9d0ea58631"
+        },
+        {
+          "priceMode": "default",
+          "customPriceGil": null,
+          "priceNote": "",
+          "id": "sample-8a4ddf61-67ee-4337-86b0-895c64125ffe",
+          "number": 15,
+          "src": "photos/sample-8a4ddf61-67ee-4337-86b0-895c64125ffe-6858a473-0af6-42c2-83c2-66706d33bc26.png",
+          "caption": "",
+          "ownerPick": false,
+          "sha256": "a31d705c6a1a52c95de6b53c12cf4dbef409477ee776fb75c8b6fae5c19a156d"
+        },
+        {
+          "priceMode": "default",
+          "customPriceGil": null,
+          "priceNote": "",
+          "id": "sample-10607f93-b61e-4dff-a265-f50cbd948c65",
+          "number": 16,
+          "src": "photos/sample-10607f93-b61e-4dff-a265-f50cbd948c65-6e697151-655a-44a7-a508-90356ecfba4c.png",
+          "caption": "",
+          "ownerPick": false,
+          "sha256": "6a7d3365fda33d47aa425a27391f732d688e5a119b9d752f570afc5e9b511152"
+        },
+        {
+          "priceMode": "default",
+          "customPriceGil": null,
+          "priceNote": "",
+          "id": "sample-e28854f3-0031-473c-b8d2-b9bfb0a736ac",
+          "number": 17,
+          "src": "photos/sample-e28854f3-0031-473c-b8d2-b9bfb0a736ac-aa53fa8a-2038-4bf9-a00e-b3c458f557a0.png",
+          "caption": "",
+          "ownerPick": false,
+          "sha256": "6341bc9282690447a58d557f8c7af04105737d3dcbc112dde844f11e6d6a03ee"
+        },
+        {
+          "priceMode": "default",
+          "customPriceGil": null,
+          "priceNote": "",
+          "id": "sample-13d0cf3b-2593-4947-a574-b0eee4b86340",
+          "number": 18,
+          "src": "photos/sample-13d0cf3b-2593-4947-a574-b0eee4b86340-fb172607-c958-4b93-a59f-38bf85aaacb4.png",
+          "caption": "",
+          "ownerPick": false,
+          "sha256": "8da2e4a6ed3fe3c0031f1c445df0ff45ef94d52ae33f2940b3fe952cc5b40c39"
         }
       ]
     }
